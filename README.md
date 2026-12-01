@@ -285,7 +285,8 @@ https://revolut.me/vitor0as
 
 ### Buymecoffee
 
-[![Buy Me A Coffee](https://shields.io)](https://buymeacoffee.com)
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://www.buymeacoffee.com/vantunes)
+
 
 
 
