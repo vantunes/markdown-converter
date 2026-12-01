@@ -288,6 +288,7 @@ https://revolut.me/vitor0as
 [![Buy Me A Coffee](https://shields.io)](https://buymeacoffee.com)
 
 
+
 Qualquer contribuição ajuda na manutenção, desenvolvimento e evolução do projeto.
 
 Obrigado pelo apoio!
