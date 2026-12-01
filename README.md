@@ -283,6 +283,10 @@ https://paypal.me/rootiv
 
 https://revolut.me/vitor0as
 
+### Buymecoffee
+
+buymeacoffee.com/vantunes
+
 Qualquer contribuição ajuda na manutenção, desenvolvimento e evolução do projeto.
 
 Obrigado pelo apoio!
