@@ -285,7 +285,8 @@ https://revolut.me/vitor0as
 
 ### Buymecoffee
 
-buymeacoffee.com/vantunes
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://www.buymeacoffee.com/vantunes)
+
 
 Qualquer contribuição ajuda na manutenção, desenvolvimento e evolução do projeto.
 
